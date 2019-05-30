@@ -77,4 +77,4 @@
 
 
 ===Діаграма ADT===
-[[https://user-images.githubusercontent.com/47101236/56461886-9a987a00-63c2-11e9-8027-37aea95621b5.png]]
+[[https://user-images.githubusercontent.com/47101236/58635097-a4809780-82f5-11e9-8a52-fb8c145daff2.png]]
